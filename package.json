@@ -1,0 +1,31 @@
+{
+  "name": "ai-appointment-setter-bot",
+  "version": "1.0.0",
+  "description": "Telegram AI appointment setter bot using OpenAI, simple lead qualification, and calendar booking demo.",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "telegram-bot",
+    "openai",
+    "appointment-setter",
+    "lead-qualification",
+    "ai-agent"
+  ],
+  "author": "Tye Fredrickson",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "openai": "^4.77.0",
+    "telegraf": "^4.16.3",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
